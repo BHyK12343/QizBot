@@ -9,3 +9,4 @@
 #  4 Добавьте токен Windows (PowerShell): $env:token="твой_токен"
   Linux/macOS: export token"твой_токен"
 #  5 после сам запуск с помощью dotnet run 
+<img width="283" height="234" alt="image" src="https://github.com/user-attachments/assets/23f23a53-2af1-4b17-b242-09a9fce7c2f6" />
